@@ -98,3 +98,14 @@
     return style;
   };
 })();
+
+
+window.addEventListener('DOMContentLoaded', () => {
+  const style = document.createElement('style');
+  style.textContent = `
+    canvas, img {
+      image-rendering: auto !important;
+    }
+  `;
+  document.head.appendChild(style);
+});
